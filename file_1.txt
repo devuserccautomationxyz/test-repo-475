@@ -1,0 +1,8 @@
+email: test@example.com
+phone: +1-555-0123
+credit_card: 4532-1488-0343-6467
+ssn: 123-45-6789
+api_key: sk_live_51234567890abcdefghij
+password: SuperSecret123!
+dob: 01/15/1990
+account_id: ACC-999-888-777

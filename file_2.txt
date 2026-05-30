@@ -1,0 +1,8 @@
+email: admin@company.com
+phone: +1-555-9876
+credit_card: 5425-2334-3010-9903
+ssn: 987-65-4321
+api_key: pk_test_51234567890abcdefghij
+password: AnotherSecret456!
+dob: 12/25/1985
+account_id: ACC-123-456-789
